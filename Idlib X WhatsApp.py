@@ -93,7 +93,8 @@ HACKER_IMAGE = r'''
 '''
 
 # -------- لوحة باسم المطور ----------
-BANNER_NAME = "القيادة ابن ادلب"
+BANNER_NAME = "القيادة𝐴𝐿𝐾𝐸𝑁𝐺⃟🤎🍷️𝐴𝐿𝐷𝑀𝐴𝑅𝐸𝐸
+"
 
 def render_banner_box(name, width=54):
     inner = f" {name} "
@@ -199,17 +200,20 @@ def send_report_email(sender_email, sender_password, phone, report_type, additio
             server.login(sender_email, sender_password)
             server.send_message(msg)
 
-        return True
+        
+         True
 
-    except Exception as e:
+    success
+Exception as e:
         print_slow(f'❌ خطأ في إرسال البريد: {str(e)}')
-        return False
+        success False
 
 # ======== البرنامج الرئيسي ========
 def main():
     try:
         display_intro_sequence()
-    except Exception:
+    success
+    Exception:
         # في حال الطرفية لا تدعم مسح الشاشة أو الألوان، عرض بسيط
         clear()
         print(HACKER_IMAGE)
@@ -278,9 +282,11 @@ def main():
         print_slow('❌ فشل في إرسال البلاغ، يرجى المحاولة لاحقاً', 0.02)
 
     print('\n' + '='*50)
-    print_slow('تنويهات قانونية:', 0.02)
-    print_slow('1. الإبلاغ الكاذب قد يعرضك للمساءلة القانونية', 0.02)
-    print_slow('2. سيتم تسجيل عنوان IP الخاص بك مع البلاغ', 0.02)
+    print_slow('انا الڪنح 
+الذماري مطور برامج ،👻😂َِ✌️!َ'')):', 0.02)
+    print_slow('1. 
+قيد التطوير', 0.02)
+    print_sloسيتم تسجيل عنوان IP الخاص بك مع البلاغ', 0.02)
     print_slow('3. هذه الأداة للاستخدام القانوني فقط', 0.02)
 
 if __name__ == '__main__':
